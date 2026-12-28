@@ -1,13 +1,11 @@
 # Aman Abhishek | Forward Deployed Engineer
 
-I build tools that help teams make decisions — from planning leave coverage to reviewing AI-assisted proposals and investigating data discrepancies.
+Delivering data platforms and AI-assisted workflows for customer teams at Deloitte.
 
-**[Explore my portfolio](https://amanabhishek-dev.github.io/)**
+**[Explore my portfolio](https://amanabhishek-dev.github.io/)** · **[View my resume](https://amanabhishek-dev.github.io/resume.html)**
 
-[Planning team coverage](https://amanabhishek-dev.github.io/#leave-coverage) · [AI-assisted proposals](https://amanabhishek-dev.github.io/#proposal-review) · [Pipeline discrepancies](https://amanabhishek-dev.github.io/#data-quality)
+[DataOps platform](https://amanabhishek-dev.github.io/#data-quality) · [Agentic proposal workflow](https://amanabhishek-dev.github.io/#proposal-review) · [Leave coverage planning](https://amanabhishek-dev.github.io/#leave-coverage)
 
 ---
 
-- 🔭 Currently: Consultant | FDE at Deloitte USI
-- 🌱 Working on: independent data-engineering and RAG projects
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/amanabhishek/)
+🔭 Consultant | FDE at Deloitte USI · 🌱 Building independent data-engineering and Agentic AI projects · 📫 [LinkedIn](https://www.linkedin.com/in/amanabhishek/)
