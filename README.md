@@ -1,16 +1,13 @@
-## Hi there 👋
+# Aman Abhishek | Forward Deployed Engineer
 
-<!--
-**amanabhishek-dev/amanabhishek-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools that help teams make decisions — from planning leave coverage to reviewing AI-assisted proposals and investigating data discrepancies.
 
-Here are some ideas to get you started:
+**[Explore my portfolio](https://amanabhishek-dev.github.io/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Planning team coverage](https://amanabhishek-dev.github.io/#leave-coverage) · [AI-assisted proposals](https://amanabhishek-dev.github.io/#proposal-review) · [Pipeline discrepancies](https://amanabhishek-dev.github.io/#data-quality)
+
+---
+
+- 🔭 Currently: Consultant | FDE at Deloitte USI
+- 🌱 Working on: independent data-engineering and RAG projects
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/amanabhishek/)
